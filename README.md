@@ -28,3 +28,4 @@ If you want a list of resources rather than tools, you should check out [this](h
  - [No Name Username Scanner](https://inteltechniques.com/osint/menu.user.html)
  - [Gaddr](https://gaddr.me/)
  - [KnowEm](https://knowem.com/) (Searches a lot of things)
+ - [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
