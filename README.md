@@ -8,6 +8,7 @@ If you want a list of resources rather than tools, you should check out [this](h
 ## Tools
  - [Maltego](https://www.paterva.com/web7/) - Open source graphical link analysis tool for gathering and connecting OSINT.
  - [Metagoofil](https://github.com/kurobeats/metagoofil) - Extract metadata from popular file types.
+ - [MyOSINT EXIF Viewer](https://www.myosintapp.com/exif-viewer.html) - Review and remove photo metadata in the browser.
  - [Recon-ng](https://github.com/lanmaster53/recon-ng) - For lots of web based recon.
  - [theHarvester](https://github.com/laramies/theHarvester) - (in my opinion) A Better version of recon-ng.
  - [cree.py](http://www.geocreepy.com/) - A geolocation OSINT tool for social media.
